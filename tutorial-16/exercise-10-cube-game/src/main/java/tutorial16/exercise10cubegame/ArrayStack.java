@@ -36,20 +36,20 @@ public class ArrayStack {
 		return (top == maxSize - 1);
 	}
 
- public int size(){
-	 return maxSize;          
- }
-public void printStack(){
-	if(top == -1){
-		System.out.println("Stack is empty!!\n");
-		
+	public int size(){
+		return maxSize;          
 	}
-	else{
-		System.out.println(stackArray[top] + " <- top");
-		for(int i = top-1; i>=0;i--){
-			System.out.println(stackArray[i]);
+	public void printStack(){
+		if(top == -1){
+			System.out.println("Stack is empty!!\n");
 			
 		}
+		else{
+			System.out.println(stackArray[top] + " <- top");
+			for(int i = top-1; i>=0;i--){
+				System.out.println(stackArray[i]);
+				
+			}
+		}
 	}
-}
 }
